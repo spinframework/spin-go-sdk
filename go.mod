@@ -1,4 +1,4 @@
-module github.com/spinframework/spin-go-sdk/v4
+module github.com/spinframework/spin-go-sdk/v5
 
 go 1.27.1
 

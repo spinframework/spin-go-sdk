@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"net/http"
 
-	spinhttp "github.com/spinframework/spin-go-sdk/v4/http"
-	"github.com/spinframework/spin-go-sdk/v4/sqlite"
+	spinhttp "github.com/spinframework/spin-go-sdk/v5/http"
+	"github.com/spinframework/spin-go-sdk/v5/sqlite"
 )
 
 type Pet struct {

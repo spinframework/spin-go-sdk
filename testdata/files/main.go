@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"os"
 
-	spinhttp "github.com/spinframework/spin-go-sdk/v4/http"
+	spinhttp "github.com/spinframework/spin-go-sdk/v5/http"
 )
 
 func init() {

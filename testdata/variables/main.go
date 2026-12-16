@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http"
 
-	spinhttp "github.com/spinframework/spin-go-sdk/v4/http"
-	"github.com/spinframework/spin-go-sdk/v4/variables"
+	spinhttp "github.com/spinframework/spin-go-sdk/v5/http"
+	"github.com/spinframework/spin-go-sdk/v5/variables"
 )
 
 func init() {

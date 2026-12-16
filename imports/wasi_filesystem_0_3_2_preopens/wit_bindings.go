@@ -74,7 +74,7 @@
 package wasi_filesystem_0_3_2_preopens
 
 import (
-	"github.com/spinframework/spin-go-sdk/v4/imports/wasi_filesystem_0_3_2_types"
+	"github.com/spinframework/spin-go-sdk/v5/imports/wasi_filesystem_0_3_2_types"
 	witRuntime "go.bytecodealliance.org/pkg/wit/runtime"
 	witTypes "go.bytecodealliance.org/pkg/wit/types"
 	"runtime"
