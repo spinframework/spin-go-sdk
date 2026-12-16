@@ -5,9 +5,9 @@ import (
 	"io"
 	"net/http"
 
-	client "github.com/spinframework/spin-go-sdk/v4/imports/wasi_http_0_3_2_client"
-	next "github.com/spinframework/spin-go-sdk/v4/imports/wasi_http_0_3_2_handler"
-	wasi "github.com/spinframework/spin-go-sdk/v4/imports/wasi_http_0_3_2_types"
+	client "github.com/spinframework/spin-go-sdk/v5/imports/wasi_http_0_3_2_client"
+	next "github.com/spinframework/spin-go-sdk/v5/imports/wasi_http_0_3_2_handler"
+	wasi "github.com/spinframework/spin-go-sdk/v5/imports/wasi_http_0_3_2_types"
 	wit "go.bytecodealliance.org/pkg/wit/types"
 )
 

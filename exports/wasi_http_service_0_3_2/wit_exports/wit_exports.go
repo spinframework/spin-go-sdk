@@ -73,8 +73,8 @@
 package wit_exports
 
 import (
-	"github.com/spinframework/spin-go-sdk/v4/exports/wasi_http_service_0_3_2/export_wasi_http_0_3_2_handler"
-	"github.com/spinframework/spin-go-sdk/v4/imports/wasi_http_0_3_2_types"
+	"github.com/spinframework/spin-go-sdk/v5/exports/wasi_http_service_0_3_2/export_wasi_http_0_3_2_handler"
+	"github.com/spinframework/spin-go-sdk/v5/imports/wasi_http_0_3_2_types"
 	witAsync "go.bytecodealliance.org/pkg/wit/async"
 	witRuntime "go.bytecodealliance.org/pkg/wit/runtime"
 	witTypes "go.bytecodealliance.org/pkg/wit/types"

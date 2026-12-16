@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"os"
 
-	spinhttp "github.com/spinframework/spin-go-sdk/v4/http"
-	"github.com/spinframework/spin-go-sdk/v4/mysql"
+	spinhttp "github.com/spinframework/spin-go-sdk/v5/http"
+	"github.com/spinframework/spin-go-sdk/v5/mysql"
 )
 
 type Pet struct {

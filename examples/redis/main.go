@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/spinframework/spin-go-sdk/v4/redis"
+	"github.com/spinframework/spin-go-sdk/v5/redis"
 )
 
 func init() {
